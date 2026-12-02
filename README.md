@@ -5,8 +5,6 @@
 <div align="center">
 PLEASE PLEASE SIGN MY CLOSE FRIEND TREE !!! TY :DDDDDD !!! my big boy grandson dyle's tree -> https://decomytree.net/t/jxydmzgs) will remove after dec 25 !!!!
 
- <div align="center">
-or mine (its not needed that much ya know . . .) https://decomytree.net/t/snvqzpqh) 
   <p align="center">
 hello these are my sonas.. let me present you :DDD!!!
 <p align="center">
