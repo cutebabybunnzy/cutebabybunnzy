@@ -1,6 +1,6 @@
 # stenzy other sonas cuz. . . .
 <p align="center">
-  *bunny noises* other acc **  u can check mmore abt me in my main acc .. you can also see my glisten sona there ! ! !
+  *bunny noises*  u can check mmore abt me in my main acc .. you can also see my glisten sona there ! ! !
   <p align="center">
 hello these are my sonas.. let me present you :DDD!!!
 <p align="center">
